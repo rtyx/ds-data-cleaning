@@ -1,3 +1,4 @@
+[![Shipping files](https://github.com/neuefische/ds-data-cleaning/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-data-cleaning/actions/workflows/workflow-02.yml)
 # Data Cleaning
 
 In this repository you will work through an example how to clean data. Since data cleaning is one part of an EDA, the containing notebook will help you with your first project.
